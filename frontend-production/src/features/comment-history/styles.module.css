@@ -1,0 +1,57 @@
+/* Slide in from right animation */
+.panel {
+  animation: slideInRight 0.3s ease-out;
+}
+
+.panelExit {
+  animation: slideOutRight 0.25s ease-out forwards;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Custom scrollbar for history panel */
+.historyScroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.historyScroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.historyScroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.historyScroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Dark mode scrollbar */
+:global(.dark) .historyScroll::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+:global(.dark) .historyScroll::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
